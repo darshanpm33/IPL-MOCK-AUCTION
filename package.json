@@ -11,7 +11,8 @@
     "dev": "node scripts/dev.mjs",
     "dev:frontend": "npm --workspace=frontend run dev",
     "dev:backend": "npm --workspace=backend run dev",
-    "build": "npm --workspace=frontend run build && npm --workspace=backend run build",
+    "build": "npm --workspace=backend run build",
+    "build:all": "npm --workspace=frontend run build && npm --workspace=backend run build",
     "start": "npm --workspace=backend run start",
     "test": "vitest run",
     "stop": "node scripts/stop.mjs",
@@ -30,6 +31,9 @@
   "license": "ISC",
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.2",
     "cors": "^2.8.6",
     "express": "^5.2.1",
     "lucide-react": "^1.16.0",
@@ -37,20 +41,17 @@
     "react-dom": "^19.2.4",
     "socket.io": "^4.8.3",
     "socket.io-client": "^4.8.3",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2",
     "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.2.2",
-    "@types/cors": "^2.8.19",
-    "@types/express": "^5.0.6",
-    "@types/node": "^25.5.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.1",
     "concurrently": "^9.2.1",
     "tailwindcss": "^4.2.2",
-    "tsx": "^4.21.0",
-    "typescript": "^6.0.2",
     "vite": "^8.0.5",
     "vitest": "^5.1.2"
   }
