@@ -3,10 +3,13 @@ dist/
 frontend/dist/
 backend/dist/
 .env
+.env.local
 frontend/.env
+frontend/.env.local
 backend/.env
 servicekey.txt
 *.key
+.vercel
 .dev-session.json
 *.log
 database/backups/
