@@ -1,0 +1,12 @@
+{
+  "name": "@auction-x-ai/backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node ../scripts/check-port.mjs 3001 backend && tsx watch --no-warnings src/server.ts",
+    "build": "tsc --noEmit",
+    "start": "tsx --no-warnings src/server.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}

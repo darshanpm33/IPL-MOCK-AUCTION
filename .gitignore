@@ -1,0 +1,15 @@
+node_modules/
+dist/
+frontend/dist/
+backend/dist/
+.env
+frontend/.env
+backend/.env
+servicekey.txt
+*.key
+.dev-session.json
+*.log
+database/backups/
+database/data/*.db
+database/data/*.db-wal
+database/data/*.db-shm

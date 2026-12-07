@@ -1,0 +1,1548 @@
+{
+  "teams": {
+    "CSK": {
+      "players": 19,
+      "overseas": 6,
+      "spent": 9995,
+      "deduction": 200,
+      "purse": 2805
+    },
+    "DC": {
+      "players": 16,
+      "overseas": 4,
+      "spent": 8500,
+      "deduction": 550,
+      "purse": 3950
+    },
+    "GT": {
+      "players": 22,
+      "overseas": 6,
+      "spent": 12125,
+      "deduction": 0,
+      "purse": 875
+    },
+    "KKR": {
+      "players": 17,
+      "overseas": 5,
+      "spent": 8235,
+      "deduction": 600,
+      "purse": 4165
+    },
+    "LSG": {
+      "players": 18,
+      "overseas": 5,
+      "spent": 8255,
+      "deduction": 0,
+      "purse": 4745
+    },
+    "MI": {
+      "players": 16,
+      "overseas": 6,
+      "spent": 9740,
+      "deduction": 0,
+      "purse": 3260
+    },
+    "PBKS": {
+      "players": 19,
+      "overseas": 6,
+      "spent": 11140,
+      "deduction": 0,
+      "purse": 1860
+    },
+    "RR": {
+      "players": 19,
+      "overseas": 5,
+      "spent": 10295,
+      "deduction": 0,
+      "purse": 2705
+    },
+    "RCB": {
+      "players": 20,
+      "overseas": 7,
+      "spent": 11585,
+      "deduction": 0,
+      "purse": 1415
+    },
+    "SRH": {
+      "players": 18,
+      "overseas": 5,
+      "spent": 8985,
+      "deduction": 0,
+      "purse": 4015
+    }
+  },
+  "players": [
+    {
+      "team_code": "CSK",
+      "player_name": "Akeal Hosein",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Anshul Kamboj",
+      "salary_lakhs": 340,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Ayush Mhatre",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Dewald Brevis",
+      "salary_lakhs": 220,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Gurjapneet Singh",
+      "salary_lakhs": 220,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Jack Edwards",
+      "salary_lakhs": 300,
+      "is_overseas": true,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Jamie Overton",
+      "salary_lakhs": 150,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Kartik Sharma",
+      "salary_lakhs": 1420,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Liam Livingstone",
+      "salary_lakhs": 600,
+      "is_overseas": true,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Mukesh Choudhary",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Noor Ahmad",
+      "salary_lakhs": 1000,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Rahul Chahar",
+      "salary_lakhs": 520,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Ramakrishna Ghosh",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Ruturaj Gaikwad",
+      "salary_lakhs": 1800,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Sanju Samson",
+      "salary_lakhs": 1800,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Sarfaraz Khan",
+      "salary_lakhs": 75,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Shivam Dube",
+      "salary_lakhs": 1200,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Shreyas Gopal",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "CSK",
+      "player_name": "Urvil Patel",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Ashutosh Sharma",
+      "salary_lakhs": 380,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Auqib Dar",
+      "salary_lakhs": 840,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Axar Patel",
+      "salary_lakhs": 1650,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "David Miller",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "KL Rahul",
+      "salary_lakhs": 1400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Kyle Jamieson",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Lungisani Ngidi",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Madhav Tiwari",
+      "salary_lakhs": 40,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Mukesh Kumar",
+      "salary_lakhs": 800,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Prithvi Shaw",
+      "salary_lakhs": 75,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Rishabh Pant",
+      "salary_lakhs": 1500,
+      "is_overseas": false,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Sameer Rizvi",
+      "salary_lakhs": 95,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Tripurana Vijay",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Tristan Stubbs",
+      "salary_lakhs": 1000,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Vipraj Nigam",
+      "salary_lakhs": 50,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "DC",
+      "player_name": "Zeeshan Ansari",
+      "salary_lakhs": 40,
+      "is_overseas": false,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Anuj Rawat",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Ashok Sharma",
+      "salary_lakhs": 90,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Glenn Phillips",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Gurnoor Singh Brar",
+      "salary_lakhs": 130,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Harshal Patel",
+      "salary_lakhs": 400,
+      "is_overseas": false,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Jason Holder",
+      "salary_lakhs": 700,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Jayant Yadav",
+      "salary_lakhs": 75,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Jos Buttler",
+      "salary_lakhs": 1575,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Kagiso Rabada",
+      "salary_lakhs": 1075,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Kumar Kushagra",
+      "salary_lakhs": 65,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Manav Suthar",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Mohammad Siraj",
+      "salary_lakhs": 1225,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Mohd. Arshad Khan",
+      "salary_lakhs": 130,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Nishant Sindhu",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Prasidh Krishna",
+      "salary_lakhs": 950,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "R. Sai Kishore",
+      "salary_lakhs": 200,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Rahul Tewatia",
+      "salary_lakhs": 400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Rashid Khan",
+      "salary_lakhs": 1800,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Sai Sudharsan",
+      "salary_lakhs": 850,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Shubman Gill",
+      "salary_lakhs": 1650,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Tom Banton",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "GT",
+      "player_name": "Washington Sundar",
+      "salary_lakhs": 320,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Angkrish Raghuvanshi",
+      "salary_lakhs": 300,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Anukul Roy",
+      "salary_lakhs": 40,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Cameron Green",
+      "salary_lakhs": 2520,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Finn Allen",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Harshit Rana",
+      "salary_lakhs": 400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Kartik Tyagi",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Manish Pandey",
+      "salary_lakhs": 75,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Prashant Solanki",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Ramandeep Singh",
+      "salary_lakhs": 400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Rinku Singh",
+      "salary_lakhs": 1300,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Rovman Powell",
+      "salary_lakhs": 150,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Sarthak Ranjan",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Saurabh Dubey",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Sunil Narine",
+      "salary_lakhs": 1200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Tim Seifert",
+      "salary_lakhs": 150,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Vaibhav Arora",
+      "salary_lakhs": 180,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "KKR",
+      "player_name": "Varun Chakaravarthy",
+      "salary_lakhs": 1200,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Abdul Samad",
+      "salary_lakhs": 420,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Aiden Markram",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Akash Singh",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Akshat Raghuwanshi",
+      "salary_lakhs": 220,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Arjun Tendulkar",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Arshin Kulkarni",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Ayush Badoni",
+      "salary_lakhs": 400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Digvesh Rathi",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Josh Inglis",
+      "salary_lakhs": 860,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Kuldeep Yadav",
+      "salary_lakhs": 1325,
+      "is_overseas": false,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Mayank Yadav",
+      "salary_lakhs": 1100,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Mitchell Marsh",
+      "salary_lakhs": 340,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Mohsin Khan",
+      "salary_lakhs": 400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Mukul Choudhary",
+      "salary_lakhs": 260,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Nicholas Pooran",
+      "salary_lakhs": 2100,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Prince Yadav",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Sam Curran",
+      "salary_lakhs": 240,
+      "is_overseas": true,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "LSG",
+      "player_name": "Shahbaz Ahmed",
+      "salary_lakhs": 240,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Arshdeep Singh",
+      "salary_lakhs": 1800,
+      "is_overseas": false,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Ashwani Kumar",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Corbin Bosch",
+      "salary_lakhs": 75,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Jasprit Bumrah",
+      "salary_lakhs": 1800,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Mitchell Santner",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Naman Dhir",
+      "salary_lakhs": 525,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Quinton de Kock",
+      "salary_lakhs": 100,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Raghu Sharma",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Raj Angad Bawa",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Rohit Sharma",
+      "salary_lakhs": 1630,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Ryan Rickelton",
+      "salary_lakhs": 100,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Shardul Thakur",
+      "salary_lakhs": 200,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Sherfane Rutherford",
+      "salary_lakhs": 260,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Suryakumar Yadav",
+      "salary_lakhs": 1635,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Tilak Varma",
+      "salary_lakhs": 800,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "MI",
+      "player_name": "Will Jacks",
+      "salary_lakhs": 525,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Azmatullah Omarzai",
+      "salary_lakhs": 240,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Ben Dwarshuis",
+      "salary_lakhs": 440,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Cooper Connolly",
+      "salary_lakhs": 300,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Hardik Pandya",
+      "salary_lakhs": 1800,
+      "is_overseas": false,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Harnoor Pannu",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Harpreet Brar",
+      "salary_lakhs": 150,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Marco Jansen",
+      "salary_lakhs": 700,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Marcus Stoinis",
+      "salary_lakhs": 1100,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Musheer Khan",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Prabhsimran Singh",
+      "salary_lakhs": 400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Priyansh Arya",
+      "salary_lakhs": 380,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Shashank Singh",
+      "salary_lakhs": 550,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Shreyas Iyer",
+      "salary_lakhs": 2675,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Suryansh Shedge",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Vishnu Vinod",
+      "salary_lakhs": 95,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Vyshak Vijaykumar",
+      "salary_lakhs": 180,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Xavier Bartlett",
+      "salary_lakhs": 80,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Yash Thakur",
+      "salary_lakhs": 160,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "PBKS",
+      "player_name": "Yuzvendra Chahal",
+      "salary_lakhs": 1800,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Aman Rao Perala",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Brijesh Sharma",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Dasun Shanaka",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Dhruv Jurel",
+      "salary_lakhs": 1400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Donovan Ferreira",
+      "salary_lakhs": 100,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Jofra Archer",
+      "salary_lakhs": 1250,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Lhuan-dre Pretorius",
+      "salary_lakhs": 30,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Manimaran Siddharth",
+      "salary_lakhs": 75,
+      "is_overseas": false,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Mohammed Shami",
+      "salary_lakhs": 800,
+      "is_overseas": false,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Nandre Burger",
+      "salary_lakhs": 350,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Ravi Bishnoi",
+      "salary_lakhs": 720,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Ravindra Jadeja",
+      "salary_lakhs": 1400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Riyan Parag",
+      "salary_lakhs": 1400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Sandeep Sharma",
+      "salary_lakhs": 400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Shubham Dubey",
+      "salary_lakhs": 80,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Sushant Mishra",
+      "salary_lakhs": 90,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Vaibhav Sooryavanshi",
+      "salary_lakhs": 110,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Yash Raj Punja",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RR",
+      "player_name": "Yashasvi Jaiswal",
+      "salary_lakhs": 1800,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Abhinandan Singh",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Bhuvneshwar Kumar",
+      "salary_lakhs": 1075,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Devdutt Padikkal",
+      "salary_lakhs": 200,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Jacob Duffy",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Jitesh Sharma",
+      "salary_lakhs": 1100,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Jordan Cox",
+      "salary_lakhs": 75,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Josh Hazlewood",
+      "salary_lakhs": 1250,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Kanishk Chouhan",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Krunal Pandya",
+      "salary_lakhs": 575,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Nuwan Thushara",
+      "salary_lakhs": 160,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Phil Salt",
+      "salary_lakhs": 1150,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Rajat Patidar",
+      "salary_lakhs": 1100,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Rasikh Dar",
+      "salary_lakhs": 600,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Romario Shepherd",
+      "salary_lakhs": 150,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Suyash Sharma",
+      "salary_lakhs": 260,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Tim David",
+      "salary_lakhs": 300,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Venkatesh Iyer",
+      "salary_lakhs": 700,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Vicky Ostwal",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Virat Kohli",
+      "salary_lakhs": 2100,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "RCB",
+      "player_name": "Yash Dayal",
+      "salary_lakhs": 500,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Abhishek Sharma",
+      "salary_lakhs": 1400,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Aniket Verma",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Brydon Carse",
+      "salary_lakhs": 100,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Eshan Malinga",
+      "salary_lakhs": 120,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Harsh Dubey",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Heinrich Klaasen",
+      "salary_lakhs": 2300,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Ishan Kishan",
+      "salary_lakhs": 1125,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Khaleel Ahmed",
+      "salary_lakhs": 480,
+      "is_overseas": false,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Krains Fuletra",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Nathan Ellis",
+      "salary_lakhs": 200,
+      "is_overseas": true,
+      "is_traded": true,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Nitish Kumar Reddy",
+      "salary_lakhs": 600,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Pat Cummins",
+      "salary_lakhs": 1800,
+      "is_overseas": true,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Praful Hinge",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Sakib Hussain",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Salil Arora",
+      "salary_lakhs": 150,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Shivang Kumar",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "Smaran Ravichandran",
+      "salary_lakhs": 30,
+      "is_overseas": false,
+      "is_traded": false,
+      "status": "RETAINED"
+    },
+    {
+      "team_code": "SRH",
+      "player_name": "T. Natarajan",
+      "salary_lakhs": 500,
+      "is_overseas": false,
+      "is_traded": true,
+      "status": "RETAINED"
+    }
+  ]
+}

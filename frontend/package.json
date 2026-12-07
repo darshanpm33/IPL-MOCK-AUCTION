@@ -1,0 +1,12 @@
+{
+  "name": "@auction-x-ai/frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node ../scripts/check-port.mjs 5173 frontend && vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5173 --strictPort",
+    "typecheck": "tsc --noEmit"
+  }
+}
