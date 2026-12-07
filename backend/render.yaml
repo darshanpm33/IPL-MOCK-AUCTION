@@ -2,7 +2,7 @@ services:
   - type: web
     name: auction-x-ai-backend
     runtime: node
-    plan: starter
+    plan: free
     buildCommand: npm install --include=dev && npm --workspace=backend run build
     startCommand: npm --workspace=backend run start
     healthCheckPath: /api/health
